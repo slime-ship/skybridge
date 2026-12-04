@@ -151,23 +151,42 @@ class UserProfileForm(forms.ModelForm):
         widgets = {'date_of_birth': forms.DateInput(attrs={'type': 'date'})}
 
 class LinkingCodeForm(forms.Form):
-    linking_code = forms.CharField(max_length=6, label='Enter Your Unique Account Activation Code')
+class LinkingCodeForm(forms.Form):
+    linking_code = forms.CharField(
+        max_length=50,
+        label='Enter Your Unique Account Activation Code'
+    )
 
 class OTPForm(forms.Form):
-    otp = forms.CharField(max_length=6, label='Enter OTP')
+    otp = forms.CharField(
+        max_length=50,
+        label='Enter OTP'
+    )
 
 class IMFForm(forms.Form):
-    imf = forms.CharField(max_length=6, label='Enter IMF code')
+    imf = forms.CharField(
+        max_length=50,
+        label='Enter IMF code'
+    )
 
 class AMLForm(forms.Form):
-    aml = forms.CharField(max_length=6, label='Enter AML code')
+    aml = forms.CharField(
+        max_length=50,
+        label='Enter AML code'
+    )
 
 class TACForm(forms.Form):
-    tac = forms.CharField(max_length=6, label='Enter TAC code')
+    tac = forms.CharField(
+        max_length=50,
+        label='Enter TAC code'
+    )
 
 class VATForm(forms.Form):
-    vat = forms.CharField(max_length=6, label='Enter VAT code')
-
+    vat = forms.CharField(
+        max_length=50,
+        label='Enter VAT code'
+    )
+    
 class ForgotPasswordForm(forms.Form):
     email = forms.EmailField(
         widget=forms.EmailInput(attrs={'class': 'form-control', 'placeholder': 'Enter your email'}),
